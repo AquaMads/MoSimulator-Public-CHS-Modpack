@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be1409438a6844eea96767966da7413b, type: 3}
+  m_Name: BovineIntervention
+  m_EditorClassIdentifier: 
+  teamNumber: 686
+  teamName: Bovine Intervention
+  robotImage: {fileID: 0}
+  mainRobot:
+    displayName: Bovine Intervention
+    robotPrefab: {fileID: 2059886204845651659, guid: 5114ce3e2a63059499aa340252373bff,
+      type: 3}
+    mainMenuPrefab: {fileID: 8948411392116330086, guid: 20ab12168e8a3e84ca9506d308e3410f,
+      type: 3}
+    spawnSelectionPrefab: {fileID: 1294586867298554541, guid: 4828f238b09692243bb11b5c7f1b3f3c,
+      type: 3}
+    preloadGamePiece: {fileID: 0}
+    tutorialCards:
+    - {fileID: 253698711277261565, guid: 64cf92b9e76044241b49dfcef500d825, type: 3}
+    - {fileID: 2707874826408707475, guid: 925a5d170461ee646aaa232a165f147b, type: 3}
+    - {fileID: 9156671633076413252, guid: 7bee1b3afbec43542b8a3a36765e1054, type: 3}
+  alternateRobots: []

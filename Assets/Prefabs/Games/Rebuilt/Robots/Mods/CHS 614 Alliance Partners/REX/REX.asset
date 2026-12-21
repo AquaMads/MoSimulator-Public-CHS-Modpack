@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be1409438a6844eea96767966da7413b, type: 3}
+  m_Name: REX
+  m_EditorClassIdentifier: 
+  teamNumber: 1727
+  teamName: REX
+  robotImage: {fileID: 0}
+  mainRobot:
+    displayName: REX
+    robotPrefab: {fileID: 7492317198582113475, guid: c04e37a06e95cb346a09da8d6014ff82,
+      type: 3}
+    mainMenuPrefab: {fileID: 5855467808624666183, guid: 60bd5c74d0c8a244c877d767ea414db0,
+      type: 3}
+    spawnSelectionPrefab: {fileID: 7124013087342679228, guid: 1cc9be37a3f2376449da5f81b873df96,
+      type: 3}
+    preloadGamePiece: {fileID: 0}
+    tutorialCards:
+    - {fileID: 5131707378535766658, guid: beaac4d8908e180469463295431cffce, type: 3}
+    - {fileID: 7620331882243734840, guid: 094213972a7d727429c8dc7aa272b5c1, type: 3}
+    - {fileID: 6274308513104826668, guid: d1d5a58069b43cc4fae8912368c901b9, type: 3}
+  alternateRobots: []

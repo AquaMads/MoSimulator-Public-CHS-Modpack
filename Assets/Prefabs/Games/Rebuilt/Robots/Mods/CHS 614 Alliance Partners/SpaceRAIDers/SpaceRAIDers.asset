@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be1409438a6844eea96767966da7413b, type: 3}
+  m_Name: SpaceRAIDers
+  m_EditorClassIdentifier: 
+  teamNumber: 2537
+  teamName: Space RAIDers
+  robotImage: {fileID: 0}
+  mainRobot:
+    displayName: Space RAIDers
+    robotPrefab: {fileID: 7298938083301627697, guid: 5ca2343fa71ae8b4e8346d45840585b3,
+      type: 3}
+    mainMenuPrefab: {fileID: 8526920846111335181, guid: 3aacf894c4a7afd49968f4aeaf252764,
+      type: 3}
+    spawnSelectionPrefab: {fileID: 8974498305578159862, guid: 80dca90043452aa4ea2cd2a811534fb3,
+      type: 3}
+    preloadGamePiece: {fileID: 0}
+    tutorialCards:
+    - {fileID: 5142353013765977234, guid: 60d57a1f94cd3be4e9e1e3ee71123110, type: 3}
+    - {fileID: 124135720871174874, guid: c7b69b8e1e0dd8d4ebec2dcb1306488b, type: 3}
+    - {fileID: 3123046572574130739, guid: 71071f82b6731424b93a3c1f29a59ffd, type: 3}
+  alternateRobots: []

@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be1409438a6844eea96767966da7413b, type: 3}
+  m_Name: NightHawks
+  m_EditorClassIdentifier: 
+  teamNumber: 614
+  teamName: Night Hawks
+  robotImage: {fileID: 0}
+  mainRobot:
+    displayName: Night Hawks
+    robotPrefab: {fileID: 7832716446089368084, guid: 9810a650374e61046a87cc010555ccf6,
+      type: 3}
+    mainMenuPrefab: {fileID: 8016867971878222111, guid: b04cb0e70085f8e488b2a9a07b3c1cbd,
+      type: 3}
+    spawnSelectionPrefab: {fileID: 7359403755143995929, guid: 984eda76ab6b72e47bb26068ca671459,
+      type: 3}
+    preloadGamePiece: {fileID: 0}
+    tutorialCards:
+    - {fileID: 5485724056541972362, guid: 67854ce8b58b85b4db3ff16d786375e6, type: 3}
+    - {fileID: 3751294138337303113, guid: 1270f484b815a2d49a935dab91b6ac26, type: 3}
+    - {fileID: 992919651606833367, guid: 3cea28d8e97d6954689dec5d02abaf94, type: 3}
+  alternateRobots: []

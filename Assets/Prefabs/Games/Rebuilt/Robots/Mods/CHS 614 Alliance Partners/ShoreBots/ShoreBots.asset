@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be1409438a6844eea96767966da7413b, type: 3}
+  m_Name: ShoreBots
+  m_EditorClassIdentifier: 
+  teamNumber: 1908
+  teamName: ShoreBots
+  robotImage: {fileID: 0}
+  mainRobot:
+    displayName: ShoreBots
+    robotPrefab: {fileID: 2794971033574549061, guid: 8a4c814f97724ec439d3ae2aa333af6b,
+      type: 3}
+    mainMenuPrefab: {fileID: 5723676298290691607, guid: 3456320de08ca5b4bbc8cde28af5cb43,
+      type: 3}
+    spawnSelectionPrefab: {fileID: 6497724054231994721, guid: 048869c5772d2e6499aa25ae51e3a72b,
+      type: 3}
+    preloadGamePiece: {fileID: 0}
+    tutorialCards:
+    - {fileID: 4033878731750514749, guid: 0906100807c5f004cb7b213d0cfd3671, type: 3}
+    - {fileID: 8201434856007529858, guid: 5f2e1144539df6a4681581bf90728300, type: 3}
+    - {fileID: 4027629426217199227, guid: ce054f98f27885043b44b15415e55b5b, type: 3}
+  alternateRobots: []

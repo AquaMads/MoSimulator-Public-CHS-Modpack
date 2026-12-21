@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be1409438a6844eea96767966da7413b, type: 3}
+  m_Name: TheBlairRobotProject
+  m_EditorClassIdentifier: 
+  teamNumber: 449
+  teamName: The Blair Robot Project
+  robotImage: {fileID: 0}
+  mainRobot:
+    displayName: The Blair Robot Project
+    robotPrefab: {fileID: 2421296500662788947, guid: 3ce80009c5b798546bc2b2cbf73b4cc9,
+      type: 3}
+    mainMenuPrefab: {fileID: 7330151335419531301, guid: cf4db272ae465b848b69c25be9904278,
+      type: 3}
+    spawnSelectionPrefab: {fileID: 6694750199735372656, guid: 52d13388ae71a2947ac9d6c43bce8d42,
+      type: 3}
+    preloadGamePiece: {fileID: 0}
+    tutorialCards:
+    - {fileID: 4341851072323752460, guid: 9d13339664b27c84d8c03d5e506bb468, type: 3}
+    - {fileID: 3378678507859080812, guid: 8d7b6ae09e62cec419f421df7bf41100, type: 3}
+    - {fileID: 5230151575700133919, guid: babf7f25f7f928144995f501d4eaad6a, type: 3}
+  alternateRobots: []

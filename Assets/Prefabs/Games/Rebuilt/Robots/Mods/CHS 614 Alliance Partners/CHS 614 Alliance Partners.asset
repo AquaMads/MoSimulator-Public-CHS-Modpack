@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e031b48ae5c148f090b1cba3d1097ada, type: 3}
+  m_Name: CHS 614 Alliance Partners
+  m_EditorClassIdentifier: 
+  modpackName: CHS 614 Alliance Partners
+  modpackVersion: 1.0.0
+  authorName: 
+  description: 
+  thumbnail: {fileID: 0}
+  robots:
+  - {fileID: 11400000, guid: 851b42e3a9583554b8c7bcfa5f2c7c20, type: 2}
+  - {fileID: 11400000, guid: 1206b270c6f194e4c923cb07db8c8f9b, type: 2}
+  - {fileID: 11400000, guid: a74fabcfa6d7e054ca7bbfab7c427e7a, type: 2}
+  - {fileID: 11400000, guid: ac32597c8fffffe4586a16f2ffe044ad, type: 2}
+  - {fileID: 11400000, guid: 059d12c063577e742bbbb2314da5f76e, type: 2}
+  - {fileID: 11400000, guid: 572b97b4b8c2ed34199d6f1e01ef956f, type: 2}
